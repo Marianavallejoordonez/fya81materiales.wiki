@@ -1,5 +1,5 @@
 # Proyecto de tecnología 
-IE educativa Fe y alegría Aures 
+IE Fe y alegría Aures 
 
 
 ![metrocable ](https://raw.githubusercontent.com/Marianavallejoordonez/fya81materiales/main/metrocable1.webp)
